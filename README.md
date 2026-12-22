@@ -3,7 +3,7 @@
 A two-screen Flutter visit log for field agents. Record a shop, an outcome and an optional note. Today's visits appear newest first. Each entry shows **Pending**, **Syncing** or **Synced**.
 
 
-[Watch Demo Here](demo/roundbook.mp4) · Captured from Flutter widget tests with simulated connectivity and fictional data.
+[Watch Demo Here](demo/roundbook.mp4) 
 
 
 ## Run
